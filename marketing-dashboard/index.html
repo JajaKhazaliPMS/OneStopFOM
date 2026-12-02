@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY MARKETING LEARNING HUB</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- SIDEBAR OVERLAY (mobile) -->
+<div class="sidebar-overlay" id="overlay"></div>
+
+<!-- LEFT SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">📣</div>
+    <h2>MY MARKETING<br>LEARNING HUB</h2>
+    <span>Semester 1 · Fund. of Marketing</span>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-label">Main</div>
+    <a class="nav-item active" href="index.html">
+      <span class="nav-icon">🏠</span> Dashboard
+    </a>
+    <a class="nav-item" href="notes.html">
+      <span class="nav-icon">📝</span> My Notes
+    </a>
+    <a class="nav-item" href="quiz.html">
+      <span class="nav-icon">🧠</span> Quiz Time
+    </a>
+
+    <div class="nav-label">Topics</div>
+    <a class="nav-item" href="notes.html">
+      <span class="nav-icon">📦</span> Marketing Mix
+    </a>
+    <a class="nav-item" href="notes.html">
+      <span class="nav-icon">🎯</span> Target Market
+    </a>
+    <a class="nav-item" href="notes.html">
+      <span class="nav-icon">📊</span> Consumer Behaviour
+    </a>
+  </nav>
+
+  <div class="sidebar-footer">
+    © 2026 Marketing Hub
+  </div>
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <button class="hamburger" id="hamburger">☰</button>
+      <div class="topbar-title">🏠 <span>Dashboard</span></div>
+    </div>
+    <div class="topbar-right">
+      <div style="text-align:right;">
+        <div style="font-size:13px;font-weight:700;color:var(--text);">Siti Hajar Binti Khazali</div>
+        <div style="font-size:11px;color:var(--muted);">Pensyarah · Sem 1</div>
+      </div>
+      <div class="avatar">👩‍🏫</div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <!-- WELCOME BANNER -->
+    <div class="welcome-banner">
+      <div>
+        <h1>Welcome to Your Marketing Hub! 🎉</h1>
+        <p>Fundamental of Marketing · Semester 1 · Let's learn & grow together!</p>
+      </div>
+      <a href="quiz.html"><button class="btn-start">Start Quiz →</button></a>
+    </div>
+
+    <!-- STAT CARDS -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon purple">📝</div>
+        <div class="stat-info">
+          <div class="stat-value" id="stat-notes">0</div>
+          <div class="stat-label">Notes Saved</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon orange">🧠</div>
+        <div class="stat-info">
+          <div class="stat-value" id="stat-quizzes">0</div>
+          <div class="stat-label">Quizzes Done</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon yellow">⭐</div>
+        <div class="stat-info">
+          <div class="stat-value" id="stat-score">—</div>
+          <div class="stat-label">Best Score</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUICK ACCESS -->
+    <div class="section-title">Quick Access</div>
+    <div class="quick-grid" style="grid-template-columns:repeat(2,1fr);max-width:360px;">
+      <a href="notes.html" class="quick-card">
+        <div class="qc-icon">📝</div>
+        <div class="qc-title">My Notes</div>
+        <div class="qc-sub">Write & save notes</div>
+      </a>
+      <a href="quiz.html" class="quick-card">
+        <div class="qc-icon">🧠</div>
+        <div class="qc-title">Quiz Time</div>
+        <div class="qc-sub">Test your knowledge</div>
+      </a>
+    </div>
+
+    <!-- TOPICS OVERVIEW -->
+    <div class="section-title">Course Topics</div>
+    <div class="card">
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:var(--purple-light);">
+          <span style="font-size:20px;">1️⃣</span>
+          <div>
+            <div style="font-weight:700;font-size:14px;">Introduction to Marketing</div>
+            <div style="font-size:12px;color:var(--muted);">Definition, scope, importance of marketing</div>
+          </div>
+          <span style="margin-left:auto;background:var(--purple);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">Week 1</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:#FFF0EB;">
+          <span style="font-size:20px;">2️⃣</span>
+          <div>
+            <div style="font-weight:700;font-size:14px;">Marketing Environment</div>
+            <div style="font-size:12px;color:var(--muted);">Macro & micro environmental factors</div>
+          </div>
+          <span style="margin-left:auto;background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">Week 2</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:#FFFBE6;">
+          <span style="font-size:20px;">3️⃣</span>
+          <div>
+            <div style="font-weight:700;font-size:14px;">Marketing Mix — 4P's</div>
+            <div style="font-size:12px;color:var(--muted);">Product, Price, Place, Promotion</div>
+          </div>
+          <span style="margin-left:auto;background:var(--yellow);color:var(--text);font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">Week 3</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:#E8F5E9;">
+          <span style="font-size:20px;">4️⃣</span>
+          <div>
+            <div style="font-weight:700;font-size:14px;">Market Segmentation, Targeting & Positioning</div>
+            <div style="font-size:12px;color:var(--muted);">STP framework explained</div>
+          </div>
+          <span style="margin-left:auto;background:#4CAF50;color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">Week 4</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:var(--purple-light);">
+          <span style="font-size:20px;">5️⃣</span>
+          <div>
+            <div style="font-weight:700;font-size:14px;">Consumer Behaviour</div>
+            <div style="font-size:12px;color:var(--muted);">Buying decision process, influencing factors</div>
+          </div>
+          <span style="margin-left:auto;background:var(--purple);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">Week 5</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
